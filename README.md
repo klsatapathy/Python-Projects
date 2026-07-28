@@ -3,4 +3,4 @@ Python Projects Collection 🚀 This repository is a collection of Python projec
  
 
 
-* this repository is now being closed permanently
+* this repository is now being closed permanently   
